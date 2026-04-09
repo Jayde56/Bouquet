@@ -1,0 +1,58 @@
+﻿body {
+  text-align: center;
+  font-family: sans-serif;
+  background: #fdf6f0;
+}
+
+#flower-container {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-top: 20px;
+}
+
+.flower-card {
+  margin: 10px;
+  cursor: pointer;
+  padding: 10px;
+  border-radius: 10px;
+  transition: 0.3s;
+}
+
+.flower-card:hover {
+  transform: scale(1.1);
+}
+
+.flower-card img {
+  width: 80px;
+}
+
+.selected {
+  border: 3px solid green;
+}
+
+#bouquet-screen {
+  display: none;
+  margin-top: 30px;
+}
+
+#basket-area {
+  position: relative;
+  width: 300px;
+  margin: auto;
+}
+
+#basket-img {
+  width: 100%;
+}
+
+#flowers-in-basket {
+  position: absolute;
+  bottom: 40px;
+  left: 50px;
+}
+
+.basket-flower {
+  position: absolute;
+  width: 60px;
+}
